@@ -1,29 +1,54 @@
-# 你好，我是 WJY0319 👋
+<img src="./assets/profile.svg" width="100%" alt="WJY0319 · Frontend Engineering &amp; Browser Automation">
 
-我做 Web 开发，最近在研究如何用浏览器自动化核对网站的隐私声明。下面三个项目都可以直接在浏览器里体验。
+## About me · 关于我
 
-## [AI Privacy Auditor · AI 隐私审计](https://github.com/WJY0319/ai-privacy-auditor)
+I build web tools that make hidden details visible, from the requests a website sends to the cost of a longer drive.
 
-**点击「拒绝」后，网站还会向哪些第三方发送请求？**
+我专注于前端工程与浏览器自动化。最近在做网站隐私审计，也开发了网页翻译 SDK 和一款帮无锡车主比较加油成本的应用。
 
-我用 Playwright 在隔离的浏览器里记录跨站请求和 Cookie 元数据，再把观察结果与隐私政策原文逐项对照。复核时可以回到对应条款，比较整改前后的变化，并导出 PDF 报告。
+**Try a demo · 直接体验**　 [Privacy · 隐私审计](https://wjy0319.github.io/ai-privacy-auditor/)　·　[Translate · 全球翻译](https://wjy0319.github.io/global-translate-showcase/)　·　[FuelCheck · 油探无锡](https://wjy0319.github.io/fuelcheckwuxi-showcase/)
 
-[体验交互演示](https://wjy0319.github.io/ai-privacy-auditor/) · [查看源码](https://github.com/WJY0319/ai-privacy-auditor) · [下载桌面版](https://github.com/WJY0319/ai-privacy-auditor/releases/latest)
+## Selected projects · 精选项目
 
-> 演示使用模拟数据。试试切换电商、SaaS 工作区和企业官网，看看每条发现背后的证据。
+<a href="https://github.com/WJY0319/ai-privacy-auditor"><img src="./assets/privacy.svg" width="100%" alt="AI Privacy Auditor · AI 隐私审计"></a>
 
-## [Global Translate · 全球翻译](https://github.com/WJY0319/global-translate-showcase)
+**Which third parties does a site still contact after you reject cookies?**  
+点击「拒绝」后，网站还会向哪些第三方发送请求？
 
-**切换语言时，缺少译文的按钮会怎样？**
+My tool links browser requests to privacy policy clauses so reviewers can compare evidence before and after a fix.
 
-我做了一套可嵌入网页的 JavaScript SDK，并提供 React 和 Vue 接入示例。展示版用预约页演示原文回退和词典差异比较。试着补齐最后一条中文译文，再切换到日语，看看两份词典如何独立更新。
+我用 Playwright 记录跨站请求和 Cookie 元数据，逐条对照隐私政策。复核时可以定位原文、比较整改前后的证据，并导出 PDF 报告。
 
-[体验交互演示](https://wjy0319.github.io/global-translate-showcase/) · [项目介绍与精选源码](https://github.com/WJY0319/global-translate-showcase) · [查看测试](https://github.com/WJY0319/global-translate-showcase/blob/main/test.mjs)
+[Live demo · 模拟报告](https://wjy0319.github.io/ai-privacy-auditor/)　/　[Source · 源码](https://github.com/WJY0319/ai-privacy-auditor)　/　[Desktop · 桌面版](https://github.com/WJY0319/ai-privacy-auditor/releases/latest)
 
-## [FuelCheck Wuxi · 油探无锡](https://github.com/WJY0319/fuelcheckwuxi-showcase)
+<a href="https://github.com/WJY0319/global-translate-showcase"><img src="./assets/translate.svg" width="100%" alt="Global Translate · 全球翻译"></a>
 
-**为了更低的油价多开几公里，划算吗？**
+**What happens when a button label has no translation?**  
+切换语言时，按钮少了一条译文怎么办？
 
-我做了一款支持离线使用的油价比价 PWA，用 SQLite 管理油站和价格记录。展示版用三座模拟油站计算绕路成本。把加油量从 40 L 调到 10 L，看看为什么推荐会从湖畔站变成近邻站。
+The SDK falls back to the original label. Add the missing Chinese translation, then switch to Japanese to check that its dictionary is unchanged.
 
-[体验交互演示](https://wjy0319.github.io/fuelcheckwuxi-showcase/) · [项目介绍与精选源码](https://github.com/WJY0319/fuelcheckwuxi-showcase) · [查看测试](https://github.com/WJY0319/fuelcheckwuxi-showcase/blob/main/test.mjs)
+我做了一套可嵌入网页的 SDK，缺少译文时保留原文。在预约页补齐中文后，覆盖数从 4/5 变为 5/5，切到日语仍是 4/5。
+
+[Live demo · 试用](https://wjy0319.github.io/global-translate-showcase/)　/　[Selected code · 精选源码](https://github.com/WJY0319/global-translate-showcase/blob/main/model.mjs)　/　[Tests · 测试](https://github.com/WJY0319/global-translate-showcase/blob/main/test.mjs)
+
+<a href="https://github.com/WJY0319/fuelcheckwuxi-showcase"><img src="./assets/fuel.svg" width="100%" alt="FuelCheck Wuxi · 油探无锡"></a>
+
+**When does cheaper fuel justify a longer drive?**  
+油价便宜多少，才值得多开几公里？
+
+My offline-friendly app includes the extra fuel used on a round trip. In the demo, a detour saves ¥4.35 at 40 L. At 10 L, the nearest station wins.
+
+我把额外往返的油费算进了加油总成本。按演示油价和默认油耗，加 40 升时绕路能省 4.35 元，改成 10 升时，最近的油站更划算。
+
+[Live demo · 试用](https://wjy0319.github.io/fuelcheckwuxi-showcase/)　/　[Selected code · 精选源码](https://github.com/WJY0319/fuelcheckwuxi-showcase/blob/main/model.mjs)　/　[Tests · 测试](https://github.com/WJY0319/fuelcheckwuxi-showcase/blob/main/test.mjs)
+
+## Toolbox · 技术栈
+
+| Focus · 方向 | Tools · 工具 |
+| --- | --- |
+| Frontend · 前端开发 | `JavaScript` `React` `Vue` `PWA` |
+| Backend · 服务端 | `Python` `FastAPI` `Node.js` `SQLite` |
+| Automation · 自动化 | `Playwright` `GitHub Actions` |
+
+[Recent work · 最近提交](https://github.com/WJY0319/ai-privacy-auditor/commits/)　·　[Releases · 版本发布](https://github.com/WJY0319/ai-privacy-auditor/releases)　·　[All repositories · 全部仓库](https://github.com/WJY0319?tab=repositories)
